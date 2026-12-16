@@ -126,4 +126,4 @@ GitHub: [Tonny-web707](https://github.com/Tonny-web707)
 
 ## License
 
-This project was developed for educational purposes as part of a Python programming lab.
+This project was developed for completed for assessment for Python programming assessment on Task Management Systems.
